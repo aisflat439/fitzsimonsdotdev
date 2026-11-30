@@ -1,0 +1,4 @@
+#!/bin/sh
+# Pushing to master deploys the live site, so check every page on a phone-sized screen first.
+# Skip with `git push --no-verify` only when you know why.
+npm run test:mobile
