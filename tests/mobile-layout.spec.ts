@@ -10,9 +10,12 @@ const pages = readdirSync(dist, { recursive: true, encoding: "utf8" })
   .map((path) => (path.endsWith("/") ? path : path + "/"))
   .sort();
 
+// Phones don't share a font. Text set in the system font is wider on Android and Linux than on an
+// iPhone or a Mac, so the wide-font run checks that nothing only fits because of the local font.
 const phones = [
-  { name: "small phone", width: 320, height: 568 },
-  { name: "phone", width: 390, height: 844 },
+  { name: "small phone", width: 320, height: 568, wideFont: false },
+  { name: "small phone, wide font", width: 320, height: 568, wideFont: true },
+  { name: "phone", width: 390, height: 844, wideFont: false },
 ];
 
 test("the built site has pages to check", () => {
@@ -26,6 +29,11 @@ for (const phone of phones) {
     for (const path of pages) {
       test(`${path} fits the screen`, async ({ page }) => {
         await page.goto(path);
+        if (phone.wideFont) {
+          await page.addStyleTag({
+            content: `body, body *:not(pre):not(pre *) { font-family: Verdana, "DejaVu Sans", sans-serif !important; }`,
+          });
+        }
 
         const layout = await page.evaluate(() => {
           const screenWidth = document.documentElement.clientWidth;

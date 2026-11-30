@@ -64,18 +64,18 @@ export const Header = () => {
           style={{
             scale: useTransform(scrollYBoundedProgress, [0, 1], [1, 0.5]),
           }}
-          className="flex justify-center"
+          className="flex justify-between w-full max-w-[14.75rem] mx-auto sm:w-auto sm:max-w-none sm:mx-0 sm:justify-center"
         >
-          {/* <li className="mx-4 text-xl sm:text-3xl">
+          {/* <li className="sm:mx-4 text-xl sm:text-3xl">
             <a href="/projects">Work</a>
           </li> */}
-          <li className="mx-4 text-xl sm:text-3xl">
+          <li className="sm:mx-4 text-xl sm:text-3xl">
             <a href="/blog">Blog</a>
           </li>
-          <li className="mx-4 text-xl sm:text-3xl">
+          <li className="sm:mx-4 text-xl sm:text-3xl">
             <a href="/speaking">Speaking</a>
           </li>
-          <li className="mx-4 text-xl sm:text-3xl">
+          <li className="sm:mx-4 text-xl sm:text-3xl">
             <a href="/slides">Slides</a>
           </li>
         </motion.ul>
