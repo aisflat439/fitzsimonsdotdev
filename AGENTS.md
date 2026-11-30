@@ -12,6 +12,10 @@ Netlify builds and publishes every push to `master`. There is no staging step, s
 - The first time on a new machine, run `npm install` and then `npx playwright install chromium`.
 - For any visible change, look at it at phone width as well as desktop before calling it done. A passing build says nothing about layout.
 
+## Images in posts
+
+Put a post's images in a folder next to it, `src/content/blog/<post-name>/`, and link them with a relative path: `![alt text](./<post-name>/picture.png)`. Astro then converts them to WebP, adds their width and height, and lazy-loads them. Images in `public/` are served untouched, so don't put post images there.
+
 ## Layout notes
 
 - Code blocks must scroll sideways inside themselves and never widen the page. The blog column in `src/layouts/BlogLayout.astro` is `w-full` for that reason.
