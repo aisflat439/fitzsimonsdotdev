@@ -1,6 +1,6 @@
 ---
-date: "2026-11-25"
-updated: "2026-11-25"
+date: "2026-11-30"
+updated: "2026-11-30"
 title: "assistant roundup"
 hashtags: ["ai", "assistants", "product", "design"]
 description: "an entirely incomplete set of observations for embedded assistants."
