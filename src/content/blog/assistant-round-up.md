@@ -90,3 +90,5 @@ the next one is "try chatgpt voice". i don't really love the way it's been moved
 i think it would be cool if that was promoted in some way, because right now it doesn't feel like we're teaching people the right way to use these tools and how powerful they can be. we're just trying to blob as much text out there so that we can do things that look like work but aren't actually work.
 
 ![chatgpt's home screen with a "try chatgpt voice" promo pinned to the bottom](/posts/assistant-round-up/promo-section.png)
+
+i'm going to keep watching this space. as we build assistants into our products, we're going to find what's good and bad about each of these. in time we'll converge on some ui patterns that are good for customers. hopefully they can be a little less dull than the ones we've picked so far.
